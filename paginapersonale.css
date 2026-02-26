@@ -1,0 +1,29 @@
+body {
+	margin: 0;
+}
+header {
+	background-color: red;
+	padding: 20px;
+}
+h1 {
+	text-align: center;
+	color: white;
+}
+a {
+	color: white;
+	text-decoration: none;
+	margin-right: 20px;
+}
+main {
+	background-color: #FFCCCB ;
+	padding: 20px;
+	color: darkblue;
+	min-height: 600px;
+}
+footer {
+	background-color: red;
+	color: white;
+	padding: 10px;
+	font-size: 14px;
+	text-align: center;
+}
